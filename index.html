@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Game 2026</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: #ffffff;
+        font-family:
+          -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
+        color: #2c3e50;
+      }
+
+      #game-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+      }
+
+      #game-canvas {
+        border: 2px solid #bdc3c7;
+        border-radius: 4px;
+        background-color: #ffffff;
+      }
+
+      #score-display {
+        font-size: 18px;
+        font-weight: 600;
+        color: #2c3e50;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="game-container">
+      <div id="score-display">Score: 0</div>
+      <canvas id="game-canvas" width="400" height="400"></canvas>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
