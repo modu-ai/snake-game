@@ -171,7 +171,7 @@ describe('AnimationManager', () => {
     });
 
     it('커스텀 이징 함수를 애니메이션에 적용 가능', () => {
-      const customEasing = (t: number) => t * t;
+      const customEasing = (t: number): number => t * t;
       const onUpdate = vi.fn();
       am.add('test', 1000, onUpdate, { easingFn: customEasing });
 

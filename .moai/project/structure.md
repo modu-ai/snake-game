@@ -4,8 +4,8 @@
 
 ```
 snake-game-2026/
+├── index.html                   # HTML 진입점 (Vite 기본 위치)
 ├── public/                      # 정적 파일
-│   ├── index.html               # HTML 진입점
 │   ├── favicon.ico              # 파비콘
 │   └── assets/                  # 정적 에셋
 │       ├── images/              # 이미지 파일
@@ -86,11 +86,14 @@ snake-game-2026/
 
 ## 디렉토리별 상세 설명
 
+### `index.html` - HTML 진입점
+
+프로젝트 루트에 위치한 HTML 진입점 파일이다. Vite는 기본적으로 루트의 index.html을 진입점으로 사용한다. Canvas 요소와 기본 레이아웃을 정의하며, 게임이 마운트되는 컨테이너를 제공한다.
+
 ### `public/` - 정적 파일
 
-빌드 과정 없이 그대로 제공되는 정적 에셋을 포함한다.
+빌드 과정 없이 그대로 제공되는 정적 에셋을 포함한다. public 디렉토리의 파일들은 빌드 시 dist 루트로 복사된다.
 
-- **index.html**: 게임이 마운트되는 HTML 파일. Canvas 요소와 기본 레이아웃을 정의한다.
 - **assets/images/**: 게임에서 사용하는 이미지 파일 (스프라이트, 배경, 아이콘 등)
 - **assets/sounds/**: 향후 확장 시 사용할 사운드 파일 디렉토리
 
@@ -215,10 +218,10 @@ main.ts
 
 | 파일 | 역할 |
 |------|------|
+| `index.html` | HTML 진입점 (프로젝트 루트) |
 | `src/main.ts` | 애플리케이션 부트스트래핑 및 초기화 |
 | `src/core/Game.ts` | 게임 엔진 핵심 (루프, 상태 관리) |
 | `src/rendering/Renderer.ts` | Canvas 렌더링 총괄 |
-| `public/index.html` | HTML 진입점 |
 
 ---
 

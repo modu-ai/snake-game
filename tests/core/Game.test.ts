@@ -1,6 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import { Game } from '../../src/core/Game';
-import { GameState, Direction, PowerUpType } from '../../src/types';
+import { GameState, Direction } from '../../src/types';
 import { STORAGE_KEY } from '../../src/utils/storage';
 
 /**
