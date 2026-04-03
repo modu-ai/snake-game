@@ -5,11 +5,7 @@
 ```
 snake-game-2026/
 ├── index.html                   # HTML 진입점 (Vite 기본 위치)
-├── public/                      # 정적 파일
-│   ├── favicon.ico              # 파비콘
-│   └── assets/                  # 정적 에셋
-│       ├── images/              # 이미지 파일
-│       └── sounds/              # 사운드 파일 (향후 확장)
+├── public/                      # 정적 파일 (향후 에셋 추가 예정)
 │
 ├── src/                         # 소스 코드 루트
 │   ├── main.ts                  # 애플리케이션 진입점
@@ -57,14 +53,22 @@ snake-game-2026/
 │   │   ├── Game.test.ts         # 게임 루프 테스트
 │   │   ├── Snake.test.ts        # 뱀 동작 테스트
 │   │   ├── Food.test.ts         # 먹이 시스템 테스트
+│   │   ├── Grid.test.ts         # 그리드 시스템 테스트
 │   │   └── Collision.test.ts    # 충돌 감지 테스트
 │   │
 │   ├── systems/                 # 시스템 테스트
+│   │   ├── InputSystem.test.ts  # 입력 시스템 테스트
 │   │   ├── LevelSystem.test.ts  # 레벨 시스템 테스트
 │   │   ├── PowerUpSystem.test.ts # 파워업 시스템 테스트
 │   │   └── ScoreSystem.test.ts  # 점수 시스템 테스트
 │   │
+│   ├── rendering/               # 렌더링 테스트
+│   │   ├── ParticleSystem.test.ts  # 파티클 시스템 테스트
+│   │   └── AnimationManager.test.ts # 애니메이션 매니저 테스트
+│   │
 │   └── utils/                   # 유틸리티 테스트
+│       ├── math.test.ts         # 수학 유틸리티 테스트
+│       ├── random.test.ts       # 랜덤 유틸리티 테스트
 │       └── storage.test.ts      # 스토리지 테스트
 │
 ├── .moai/                       # MoAI 설정
@@ -92,10 +96,7 @@ snake-game-2026/
 
 ### `public/` - 정적 파일
 
-빌드 과정 없이 그대로 제공되는 정적 에셋을 포함한다. public 디렉토리의 파일들은 빌드 시 dist 루트로 복사된다.
-
-- **assets/images/**: 게임에서 사용하는 이미지 파일 (스프라이트, 배경, 아이콘 등)
-- **assets/sounds/**: 향후 확장 시 사용할 사운드 파일 디렉토리
+빌드 과정 없이 그대로 제공되는 정적 에셋을 포함한다. public 디렉토리의 파일들은 빌드 시 dist 루트로 복사된다. 현재는 비어 있으며, 향후 파비콘, 이미지, 사운드 등의 에셋을 추가할 예정이다.
 
 ### `src/` - 소스 코드
 
@@ -171,7 +172,12 @@ Canvas API를 활용한 그래픽 렌더링을 담당한다.
 
 ### `tests/` - 테스트
 
-Vitest 프레임워크를 사용한 단위 테스트 및 통합 테스트를 포함한다. 소스 코드 구조를 미러링하여 테스트 파일을 배치한다.
+Vitest 프레임워크를 사용한 단위 테스트 및 통합 테스트를 포함한다. 소스 코드 구조를 미러링하여 테스트 파일을 배치한다. 총 14개 테스트 파일, 242개 테스트 케이스.
+
+- **core/**: Game, Snake, Food, Grid, Collision 핵심 엔진 테스트 (5개 파일)
+- **systems/**: InputSystem, LevelSystem, PowerUpSystem, ScoreSystem 시스템 테스트 (4개 파일)
+- **rendering/**: ParticleSystem, AnimationManager 렌더링 로직 테스트 (2개 파일)
+- **utils/**: math, random, storage 유틸리티 테스트 (3개 파일)
 
 ---
 
