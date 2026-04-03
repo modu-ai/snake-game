@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/og-banner.png" alt="클로드 코드로 시작하는 실전 에이전틱 코딩" width="100%" />
+</p>
+
 # Snake Game 2026
 
 > **'클로드 코드로 시작하는 실전 에이전틱 코딩'** 책의 실습 예제 프로젝트입니다.
